@@ -1,0 +1,7 @@
+[package]
+name = "rust-async-executor"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal from-scratch cooperative async executor in pure Rust std"
+
+[dependencies]
