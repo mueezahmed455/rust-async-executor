@@ -1,5 +1,7 @@
 # rust-async-executor
 
+[![CI](https://github.com/mueezahmed455/rust-async-executor/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/rust-async-executor/actions/workflows/ci.yml)
+
 A minimal, from-scratch cooperative async executor built purely on Rust `std` (zero external crates, Rust 2024 edition).
 
 ## Features
